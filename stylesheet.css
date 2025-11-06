@@ -1,0 +1,512 @@
+* {
+  box-sizing: border-box;
+}
+
+* {
+  font-family: "Limelight", sans-serif;
+  font-style: normal;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-areas:
+  'head'
+  'nav-bar'
+  'body';
+  gap: 10px;
+}
+
+.button {
+  position: fixed; /* Fixed/sticky position */
+  bottom: 20px; /* Place the button at the bottom of the page */
+  right: 30px; /* Place the button 30px from the right */
+  z-index: 99; /* Make sure it does not overlap */
+  border: none; /* Remove borders */
+  outline: none; /* Remove outline */
+  background-color: rgba(149, 189, 255, 0.37); /* Set a background color */
+  color: white; /* Text color */
+  padding: 15px; /* Some padding */
+  border-radius: 10px; /* Rounded corners */
+  font-size: 18px; /* Increase font size */
+}
+
+.button:hover {
+  background-color: #a1bec2;
+}
+
+/* Navbar links */
+h1,
+.nav-bar {
+  box-shadow: 10px 10px 9px 10px #888888;
+  display: block;
+  background: #576366;
+  text-align: center;
+  padding-right: 30px;
+  padding-left: 30px;
+  border-radius: 10px;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+h1,
+.nav-div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav a:hover {
+  color: #a2d8f3;
+}
+
+* {
+  text-decoration: none;
+}
+
+h1,
+.logo a {
+  font-size: 45px; 
+  font-weight: 900;
+  color: white;
+}
+
+
+li {
+  list-style: none;
+  display: inline-block;
+}
+
+li a {
+  color: white;
+  font-size: 25px;
+  font-weight: bold; 
+  margin-right: 25px;
+}
+
+.info {
+  color: aliceblue
+}
+
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Limelight&display=swap');
+
+h2 {
+  font-size: 60px;
+  color: aliceblue;
+  display: block;
+}
+
+h2:hover {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  transition: transform 0.3s;
+  min-width: 250px;
+  transform: scale(1.2);
+}
+
+.hero {
+    /* Sizing */
+    width: 100vw;
+    height: 100vh;
+    
+    /* Flexbox stuff */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Text styles */
+    text-align: center;
+    
+    /* Background styles */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.2)), url(https://christopherduquet.com/wp-content/uploads/2024/04/diamond-pricing-guide-christopher-duquet-fine-jewelry.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.hero h2 {
+    
+    /* Margins */
+  font-size: 45px;
+    margin-top: 0;
+    margin-bottom: 0.5em;
+ padding: 20%
+}
+
+.box2 {
+  height: 100vh;
+  width: 100%;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.3)), url("https://bharatjewellers.ca/wp-content/uploads/2025/04/Natural-Diamonds-Timeless-Beauty-from-the-Earth.webp");
+  background-size: cover;
+      /* Flexbox stuff */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Text styles */
+    text-align: center;
+}
+
+h3 {
+  text-align: center;
+  font-size: 50px;
+  margin: 0;
+}
+
+.box2 h4 {
+  font-size: 2em;
+  margin-top: 0;
+  margin-bottom: 0.5em;
+}
+
+h4 {
+  color: aliceblue;
+  font-size: 20px;
+}
+
+.box2 {
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+  overflow-x: auto;
+  white-space: nowrap;
+  width: 100%;
+  justify-content: center;
+  flex-wrap: nowrap;
+    }
+    
+.box2 a {
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  transition: transform 0.3s;
+  min-width: 250px;
+    }
+    
+.box2 a:hover {
+        transform: scale(1.2);
+    }
+    
+.box2 a img {
+        width: 70%;
+        height: 70%;
+        border-radius: 6px;
+        object-fit: cover;
+    }
+
+
+.hero2 {
+      /* Sizing */
+    width: 100vw;
+    height: 100vh;
+    
+    /* Flexbox stuff */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Text styles */
+    text-align: center;
+    
+    /* Background styles */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.2)), url(https://asset.swarovski.com/videos/f_auto,q_auto,w_1920,h_1080,c_fill/so_5,du_6/ac_none/so_0/swa-cms/videos/2024_CREATED_DIAMONDS_RING_CONFIGURATOR_KVID-FORMAT-15SEC_16-9_LOGO_PRORES/TT.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.about-content p {
+    margin-bottom: 20px;
+    color: white;
+    display: block;
+    text-align: center;
+  font-size: 30px;
+  line-height: 1.2;
+  padding-left: 300px;
+  padding-right: 300px;
+}
+
+.about-content p:hover {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  transition: transform 0.3s;
+  min-width: 250px;
+  transform: scale(1.2);
+}
+
+.about-content h2 {
+  font-size: 50px;
+}
+
+.box3 {
+        /* Sizing */
+    width: 100vw;
+    height: 100vh;
+    
+    /* Flexbox stuff */
+    justify-content: center;
+    align-items: center;
+    
+    /* Text styles */
+    text-align: center;
+    
+    /* Background styles */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.2)), url(https://www.diamondnet.ca/wp-content/uploads/2020/11/which-is-rarer-diamond-or-gold.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.box3 p {
+    margin-bottom: 20px;
+    color: white;
+    display: block;
+    text-align: center;
+  font-size: 30px;
+  line-height: 1.2;
+  padding-left: 300px;
+  padding-right: 300px;
+}
+
+.box3 p:hover {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  transition: transform 0.3s;
+  min-width: 250px;
+  transform: scale(1.2);
+}
+
+.box3 h2 {
+  margin: 0;
+  padding-top: 200px;
+  font-size: 50px;
+}
+
+iframe {
+    object-fit: fill;
+    z-index: -1;
+    align-content: center;
+    min-height: 100%;
+    min-width: 100%;
+}
+
+h4 {
+  text-align: center;
+}
+
+.jewelry-info h2 {
+    
+    /* Margins */
+  font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 0.5em;
+ padding-top: 20%;
+  font-weight: 800;
+}
+
+.hero3 {
+    
+    /* Flexbox stuff */
+    justify-content: center;
+    align-items: center;
+    
+    /* Text styles */
+    text-align: center;
+    
+    /* Background styles */
+    background-image: linear-gradient(rgba(0, 0, 0, 1.9),rgba(0, 0, 0, 0.4)), url(https://www.goldmarket.fr/wp-content/uploads/2025/09/c4a9de70thumbnail.jpeg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.jewelry-info p {
+    color: white;
+    display: block;
+    text-align: center;
+  font-size: 30px;
+  line-height: 1.2;
+  padding-left: 300px;
+  padding-right: 300px;
+}
+
+.jewelry-info p:hover {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  transition: transform 0.3s;
+  min-width: 250px;
+  transform: scale(1.2);
+}
+
+.jewelry-products h4 {
+  color: aliceblue;
+  padding-top: 10%;
+  font-size: 35px;
+}
+
+.jewelry-products img{
+  padding-top: 20px;
+  height: 500px;
+}
+
+.jewelry-products img:hover {
+    position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  transition: transform 0.3s;
+  min-width: 250px;
+  transform: scale(1.2);
+}
+
+.hero4 {
+    
+    /* Flexbox stuff */
+    justify-content: center;
+    align-items: center;
+    
+    /* Text styles */
+    text-align: center;
+    
+    /* Background styles */
+    background-image: linear-gradient(rgba(0, 0, 0, 1.9),rgba(0, 0, 0, 0.4)), url(https://www.bobswatches.com/rolex-blog/wp-content/uploads/2019/08/PatekPhilippe_5D3_9435-2-Edit.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.fine-watches-info p {
+      color: white;
+    display: block;
+    text-align: center;
+  font-size: 30px;
+  line-height: 1.2;
+  padding-left: 300px;
+  padding-right: 300px;
+}
+
+.fine-watches-info p:hover {
+    position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  transition: transform 0.3s;
+  min-width: 250px;
+  transform: scale(1.2);
+}
+
+.fine-watches-products h4 {
+    color: aliceblue;
+  padding-top: 10%;
+  font-size: 35px;
+}
+
+.fine-watches-products img {
+    padding-top: 20px;
+  height: 500px;
+}
+
+.fine-watches-products img:hover {
+    position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  transition: transform 0.3s;
+  min-width: 250px;
+  transform: scale(1.2);
+}
+
+.fine-watches-info h2 {
+      /* Margins */
+  font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 0.5em;
+ padding-top: 20%;
+  font-weight: 800;
+}
+
+.hero5 {
+      /* Sizing */
+    width: 100vw;
+    height: 100vh;
+    
+    /* Flexbox stuff */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Text styles */
+    text-align: center;
+    
+    /* Background styles */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.2)), url(https://bloximages.newyork1.vip.townnews.com/tulsapeople.com/content/tncms/assets/v3/editorial/4/65/465b050a-e2c3-11ed-946c-b744ceed2e96/6446b8a0802e8.image.jpg?resize=1200%2C800);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.hero5 h2 {
+  font-size: 50px;
+}
+
+.contact-info h3 {
+  color: aliceblue
+}
+
+.contact-box2 {
+  height: 100vh;
+  width: 100%;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.3)), url("https://s3-media0.fl.yelpcdn.com/bphoto/ilpf5sdzYD25WawEVVurTw/1000s.jpg");
+  background-size: cover;
+      /* Flexbox stuff */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Text styles */
+    text-align: center;
+}
+
+.contact-box2 h4 {
+    margin-bottom: 20px;
+    color: white;
+    display: block;
+    text-align: center;
+  font-size: 30px;
+  line-height: 1.2;
+  padding: 50px;
+}
+
+.contact-box2 h4:hover {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  transition: transform 0.3s;
+  min-width: 250px;
+  transform: scale(1.1);
+}
+
+.contact-box2 h4 {
+  margin: 0;
+  padding-top: 200px;
+  font-size: 35px;
+}
